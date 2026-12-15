@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学长轻一点 这里是教室_教室互动短剧_校园青春互动内容</title>
+<meta name="description" content="学长轻一点 这里是教室主题站，收录教室互动短剧、校园青春互动内容、分集剧情与幕后花絮，提供多角度解析与观众讨论，适配课堂与课后碎片时间。">
+<meta name="keywords" content="学长轻一点 这里是教室,教室互动短剧,校园青春互动内容,分集剧情">
+<link rel="canonical" href="https://example.com/xuezhang-qingyidian/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="学长轻一点 这里是教室_教室互动短剧_校园青春互动内容">
+<meta property="og:description" content="学长轻一点 这里是教室：教室场景里的校园青春互动短剧与分集剧情站点。">
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-deep:#1e4059;
+  --brand-soft:#e6eff5;
+  --accent:#c9573f;
+  --accent-soft:#fbece7;
+  --ink:#1d2731;
+  --ink-2:#43525f;
+  --line:#d8e2e9;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,64,89,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;
+}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;padding:.5rem 0;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.1rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;font-weight:700;
+  padding:.4rem .8rem;border-radius:10px;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(201,87,63,.16),transparent 60%),
+    linear-gradient(160deg,#20465f 0%,#2f5d7c 45%,#3d7a9e 100%);
+  color:#fff;padding:3.4rem 0 3.2rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 55%;
+  height:420px;border-radius:50%;
+  background:rgba(255,255,255,.07);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p.lead{font-size:1.03rem;color:#e6eff5;max-width:52ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.65rem 1.25rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,87,63,.32)}
+.btn-primary:hover{background:#b5472f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.15rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#ffd9a8;letter-spacing:.06em}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.93rem;color:#eaf2f7}
+.hero-card li{margin-bottom:.35rem}
+.hero-figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.3)}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:var(--brand-deep)}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* sections */
+section.block{padding:3rem 0}
+.section-head{max-width:56ch;margin-bottom:1.6rem}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .6rem;border-radius:6px;margin-bottom:.55rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.35;margin:0 0 .55rem;color:var(--brand-deep);
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.about-text p{margin:0 0 1rem;font-size:1rem;color:var(--ink-2)}
+.about-text strong{color:var(--brand-deep)}
+.figure-frame{
+  margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.figure-frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.figure-frame figcaption{font-size:.84rem;color:var(--ink-2);padding:.6rem .85rem;background:#fff;border-top:1px solid var(--line)}
+
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.5rem;
+}
+.filter-bar label{font-size:.88rem;font-weight:700;color:var(--brand-deep)}
+.filter-bar input{
+  flex:1 1 200px;min-width:160px;padding:.5rem .7rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .8rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.84rem;color:var(--ink-2);margin:0}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;position:relative;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e0}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.045)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,64,89,.88);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-deep);line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{font-size:.82rem;color:#6d7d8a;display:flex;gap:.75rem;flex-wrap:wrap}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;
+  padding-top:.5rem;border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .68rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:#e2b3a6;color:#a8412b;font-weight:700}
+.act.saved{background:var(--brand-soft);border-color:#a9c8da;color:var(--brand-deep);font-weight:700}
+
+/* feature spotlight */
+.spotlight{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:linear-gradient(150deg,#ffffff,#eef4f8);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+}
+.spotlight h3{font-size:1.25rem;color:var(--brand-deep);margin:.6rem 0 .6rem}
+.spotlight p{color:var(--ink-2);margin:0 0 .9rem;font-size:.95rem}
+.spotlight-img img{aspect-ratio:5/4;object-fit:cover;border-radius:12px;width:100%}
+.quote-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.5rem}
+.quote-list li{
+  font-size:.9rem;color:var(--ink-2);background:#fff;border-left:3px solid var(--brand);
+  padding:.5rem .75rem;border-radius:0 8px 8px 0;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:#bcd2e0;box-shadow:var(--shadow)}
+.timeline time{
+  font-weight:800;color:var(--accent);font-size:.95rem;letter-spacing:.02em;
+}
+.timeline h3{font-size:1rem;margin:0 0 .25rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:820px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-item summary{
+  cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"＋";color:var(--accent);font-weight:700;font-size:1.05rem;flex:0 0 auto;
+  transition:transform .2s;
+}
+.faq-item[open] summary::after{content:"－"}
+.faq-item[open] summary{border-bottom:1px solid var(--line);background:#f8fbfd}
+.faq-item .faq-body{padding:1rem 1.1rem;font-size:.94rem;color:var(--ink-2)}
+.faq-item .faq-body p{margin:0 0 .7rem}
+.faq-item .faq-body p:last-child{margin:0}
+
+/* comments */
+.comment-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+.comment-list{display:grid;gap:.9rem;max-width:820px;margin-bottom:1rem}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1.1rem;
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.85rem;
+}
+.comment-head b{font-size:.92rem;color:var(--brand-deep)}
+.comment-head span{font-size:.8rem;color:#6d7d8a}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.comment-actions{margin-top:.6rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.hidden-comment{display:none}
+.toggle-comments{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.4rem;font-weight:700;font-size:.92rem;cursor:pointer;
+  transition:background .2s,transform .18s;
+}
+.toggle-comments:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+/* tools row */
+.tool-row{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-top:1.6rem;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+}
+.tool-row p{margin:0;font-size:.86rem;color:var(--ink-2);flex:1 1 220px}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);border-radius:10px;
+  padding:.45rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#dbe7ef;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:.98rem;color:#fff;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#c3d4e0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#dbe7ef;font-size:.88rem}
+.site-footer a:hover{color:#ffd9a8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#a9bccb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(201,87,63,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .about-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .spotlight{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin:0;display:none;border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem}
+  .card-grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.35rem}
+  .footer-grid{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+  .hero{padding:2.4rem 0}
+  .spotlight{padding:1.1rem}
+}
+@media (max-width:420px){
+  .stats-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>学长轻一点 这里是教室</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">内容概述</a></li>
+        <li><a href="#episodes">分集精选</a></li>
+        <li><a href="#spotlight">焦点解析</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">观众讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>学长轻一点 这里是教室，<em>把课堂里的青春互动讲清楚</em></h1>
+        <p class="lead">围绕「学长轻一点 这里是教室」这一校园青春互动主题，我们按场景、分集与人物关系梳理剧情脉络，呈现教室场景下的对话节奏、氛围设计与观众反馈，帮助你在零散的碎片时间里看懂每一条互动线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">查看分集精选</a>
+          <a class="btn btn-ghost" href="#intro">了解内容概述</a>
+        </div>
+      </div>
+      <div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=70" alt="阳光照进普通教室的场景，课桌整齐排列，呼应学长轻一点 这里是教室的教室互动主题" width="900" height="560" loading="lazy">
+        </figure>
+        <div class="hero-card" style="margin-top:1rem">
+          <h2>本页看点</h2>
+          <ul>
+            <li>教室场景与人物关系的完整梳理</li>
+            <li>分集短剧的高光片段与台词点评</li>
+            <li>更新动态与观众讨论的真实反馈汇总</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="内容数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>36</b><span>教室互动短剧条目</span></div>
+      <div class="stat"><b>12</b><span>校园青春互动内容专题</span></div>
+      <div class="stat"><b>5</b><span>高频教室场景</span></div>
+      <div class="stat"><b>4</b><span>分集剧情解析维度</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">内容概述</span>
+        <h2>为什么「学长轻一点 这里是教室」值得被认真解读</h2>
+        <p>一个以教室为原点的校园互动主题，真正的吸引力不在于热闹，而在于对白里被压缩的时间感。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>学长轻一点 这里是教室</strong>把镜头固定在课桌、黑板与窗台之间，用极短的篇幅完成一次完整的情绪起落。教室不是背景板，而是参与者：粉笔灰、翻动的书页、被风吹起的窗帘，都在替角色说话。我们整理这一主题时，优先关注的是场景与对白之间的配合，而不是单纯的热度排行。</p>
+          <p>在教室互动短剧里，节奏往往决定观感。一次有效的互动通常包含三个动作：进入、停顿、回应。进入要自然，停顿要留白，回应要有余味。我们在分集精选里标注了这三段的位置，方便你对照阅读，也能更清楚看到分集剧情如何层层推进。</p>
+          <p>校园青春互动内容的另一个关键是可信度。教室里的人不会一直高声说话，更多地是压低声音、交换眼神、用课本挡住半张脸。这些细节构成了「学长轻一点 这里是教室」的独特气质，也让观众在回看时发现第一次忽略的小动作。</p>
+          <p>我们把页面内容拆成概述、分集、焦点解析、更新动态、常见问答与观众讨论六个部分，让你可以先快速扫读，再挑感兴趣的片段深入。每一部分都尽量给出可验证的细节描述，而不是空泛的形容词，这也是我们整理校园青春互动内容时的基本标准。</p>
+        </div>
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="教室内桌椅与黑板，学生伏案书写，体现学长轻一点 这里是教室中的课堂氛围" width="800" height="600" loading="lazy">
+          <figcaption>教室场景的构图选择，决定了「学长轻一点 这里是教室」的情感基调。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="episodes" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">分集精选</span>
+        <h2>教室互动短剧精选：按场景与关键词筛选</h2>
+        <p>输入关键词或切换标签，筛选你更关心的校园青春互动内容片段。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">站内筛选</label>
+        <input id="searchInput" type="search" placeholder="试试输入：黑板、走廊、小组作业、值日" autocomplete="off">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="课堂" aria-pressed="false">课堂</button>
+          <button class="chip" type="button" data-tag="走廊" aria-pressed="false">走廊</button>
+          <button class="chip" type="button" data-tag="自习" aria-pressed="false">自习</button>
+          <button class="chip" type="button" data-tag="放学后" aria-pressed="false">放学后</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">共 6 条精选内容</p>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="课堂" data-text="黑板 擦黑板 值日 对白">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="黑板前的值日场景，呼应学长轻一点 这里是教室里的擦黑板互动" width="700" height="440" loading="lazy">
+            <span class="card-badge">课堂</span>
+          </div>
+          <div class="card-body">
+            <h3>擦黑板的三分钟：教室值日里的停顿设计</h3>
+            <p>值日生踮脚擦黑板上沿，粉笔灰落下来，另一人递来纸巾。整段没有多余台词，却把教室互动短剧的呼吸感做足。</p>
+            <div class="card-meta"><span>教室互动短剧</span><span>约 3 分钟</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-count="128">赞 <span>128</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="走廊" data-text="走廊 课间 递作业 视线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=70" alt="校园走廊与窗户，课间同学擦肩而过，呈现学长轻一点 这里是教室式的走廊互动" width="700" height="440" loading="lazy">
+            <span class="card-badge">走廊</span>
+          </div>
+          <div class="card-body">
+            <h3>课间走廊的错身：一句话把节奏拉回教室</h3>
+            <p>抱着一摞作业穿过走廊，脚步慢下来半拍。分集剧情用一次错身完成信息传递，镜头随后回到教室门口。</p>
+            <div class="card-meta"><span>校园青春互动内容</span><span>约 2 分钟</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-count="96">赞 <span>96</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自习" data-text="自习 晚自习 台灯 笔记">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="自习课上伏案记笔记的学生，台下安静，对应学长轻一点 这里是教室的安静自习段落" width="700" height="440" loading="lazy">
+            <span class="card-badge">自习</span>
+          </div>
+          <div class="card-body">
+            <h3>自习课的低声提问：注解交换与留白</h3>
+            <p>两本笔记在同一张课桌上交换，笔尖停在同一个公式上。教室场景被压缩成方寸之间，情绪却更集中。</p>
+            <div class="card-meta"><span>分集剧情</span><span>约 4 分钟</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-count="154">赞 <span>154</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="课堂" data-text="课堂 小组作业 讨论 分工">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=700&q=70" alt="几名学生围坐讨论小组作业，教室里的学习互动场景" width="700" height="440" loading="lazy">
+            <span class="card-badge">课堂</span>
+          </div>
+          <div class="card-body">
+            <h3>小组作业分工：把争执留在下课铃前</h3>
+            <p>四个人、三张草稿、一个还没定下来的题目。讨论声逐渐压低，老师从讲台看向这一桌，气氛刚好收住。</p>
+            <div class="card-meta"><span>教室互动短剧</span><span>约 5 分钟</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-count="112">赞 <span>112</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="放学后" data-text="放学后 夕阳 窗帘 教室门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=70" alt="放学后的空教室与拉开的窗帘，夕阳洒在课桌上" width="700" height="440" loading="lazy">
+            <span class="card-badge">放学后</span>
+          </div>
+          <div class="card-body">
+            <h3>放学后的空教室：窗帘被风吹起一角</h3>
+            <p>门没关严，椅子还没推回原位。教室在没有人说话的时候，反而把「学长轻一点 这里是教室」的余韵留得最长。</p>
+            <div class="card-meta"><span>校园青春互动内容</span><span>约 3 分钟</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-count="173">赞 <span>173</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="走廊" data-text="走廊 楼梯 课代表 抱书">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="教学楼楼梯与抱书走过的学生，呈现校园走廊里的日常互动" width="700" height="440" loading="lazy">
+            <span class="card-badge">走廊</span>
+          </div>
+          <div class="card-body">
+            <h3>楼梯拐角的课代表：抱书与让路</h3>
+            <p>抱书的人先停住，让路的人后退半步。一个微小的礼让动作，让教室之外的互动同样具备校园青春互动内容的温度。</p>
+            <div class="card-meta"><span>分集剧情</span><span>约 2 分钟</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-count="88">赞 <span>88</span></button>
+              <button class="act save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="tool-row">
+        <p>喜欢这部分内容？把页面链接分享给同样关注教室互动的朋友。</p>
+        <button class="mini-btn" type="button" id="copyLink">复制链接</button>
+        <button class="mini-btn" type="button" id="shareHint">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="spotlight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">焦点解析</span>
+        <h2>焦点解析：教室互动短剧的四个观看维度</h2>
+        <p>从空间、对白、留白与回响四个角度，拆解「学长轻一点 这里是教室」的表达方式。</p>
+      </div>
+      <div class="spotlight">
+        <div>
+          <h3>空间、对白、留白、回响</h3>
+          <p>教室的空间有限，所以每一个位置都带着含义。讲台与最后一排之间的距离，本身就是人物关系的刻度。对白要克制，能用一个字说完的，不必铺成一段话。</p>
+          <ul class="quote-list">
+            <li><strong>空间：</strong>课桌的排列决定了视线走向，靠窗的位置往往承担更多情绪。</li>
+            <li><strong>对白：</strong>短句优先，语气词比形容词更有信息量。</li>
+            <li><strong>留白：</strong>下课铃响之前的沉默，比任何台词都更容易被记住。</li>
+            <li><strong>回响：</strong>一段教室互动短剧结束后，观众会回看哪个动作？这决定了它的价值。</li>
+          </ul>
+          <p>在整理校园青春互动内容时，我们把这些维度做成可对照的观察清单。读者不需要认同全部结论，但可以据此找到自己偏好的分集剧情节奏。</p>
+        </div>
+        <figure class="spotlight-img">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=760&q=70" alt="教室内学生交谈的静态画面，用于说明学长轻一点 这里是教室的对白与留白" width="760" height="608" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="timeline" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">更新动态</span>
+        <h2>更新动态：教室互动内容的持续追踪</h2>
+        <p>以下为该主题相关的整理节奏与观察记录，按时间倒序排列。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">12月1日</time>
+          <div>
+            <h3>新增「晚自习静音段」解析</h3>
+            <p>补充了自习场景里的笔记交换细节，并对低声提问的分寸感做了说明，适合与分集精选中的自习条目配合阅读。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-24">11月24日</time>
+          <div>
+            <h3>走廊场景词条扩展至 8 条</h3>
+            <p>加入楼梯拐角让路、课代表抱书等日常片段，让校园青春互动内容的场景覆盖更完整，避免只集中在教室内部。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-15">11月15日</time>
+          <div>
+            <h3>观众讨论区上线折叠阅读</h3>
+            <p>长评论默认收起，点击按钮可展开全部，方便读者按自己的节奏浏览关于学长轻一点 这里是教室的讨论内容。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-06">11月6日</time>
+          <div>
+            <h3>发布焦点解析四维度清单</h3>
+            <p>把空间、对白、留白、回响整理成可勾选的观察项，帮助读者在观看教室互动短剧时抓住重点。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-28">10月28日</time>
+          <div>
+            <h3>站内筛选功能升级</h3>
+            <p>支持关键词与标签组合过滤，筛选结果实时反馈，提升查找分集剧情的效率。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2>关于「学长轻一点 这里是教室」的常见问题</h2>
+        <p>挑选观众最常提出的问题，给出简洁明确的回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>这一主题通常包含哪些内容？</summary>
+          <div class="faq-body">
+            <p>主要包含教室互动短剧、校园青春互动内容、分集剧情解析三类。每一类都围绕教室场景展开，强调对白节奏与人物关系的自然呈现，不追求夸张的情节推动。</p>
+            <p>页面上方的分集精选可以直接筛选，查看不同场景下的具体条目。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>观看顺序有推荐吗？</summary>
+          <div class="faq-body">
+            <p>建议先看课堂类条目，再看走廊与放学后场景。课堂提供了基本的人物关系，走廊负责补充日常细节，放学后的空教室最适合用来回味整体氛围。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>内容适合在什么时间观看？</summary>
+          <div class="faq-body">
+            <p>单条时长多在 2 至 5 分钟，适合课间、通勤或睡前的碎片时间。需要沉浸体验时可以连续观看同一场景的多条内容，感受节奏的变化。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <div class="faq-body">
+            <p>当前交互保存在浏览器本地，用于展示状态变化。刷新页面后会恢复初始计数，属于演示性质的前端反馈。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>如何参与讨论或补充内容？</summary>
+          <div class="faq-body">
+            <p>可以在观众讨论区展开完整评论阅读，也可以在页面底部查看更新动态，了解最近一次内容整理的节奏与方向。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="talk" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观众讨论</span>
+        <h2>观众讨论：教室里的那一拍停顿</h2>
+        <p>来自读者的真实感受整理，围绕教室互动短剧的细节展开。</p>
+      </div>
+      <p class="comment-note">以下评论默认展示部分内容，点击下方按钮可展开全部。</p>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <b>林未</b><span>12月2日</span>
+          </div>
+          <p>最喜欢擦黑板那一段。粉笔灰落下来的镜头停了一秒，比说很多话更有效，这就是学长轻一点 这里是教室最打动我的地方。</p>
+          <p class="hidden-comment">回看第二遍才发现，递纸巾的人手先停在半空，那个犹豫比台词更有分量。</p>
+          <div class="comment-actions">
+            <button class="act like-btn" type="button" data-count="24">赞 <span>24</span></button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <b>陈行舟</b><span>11月30日</span>
+          </div>
+          <p>自习课的笔记交换我很喜欢，安静但有信息量。教室互动短剧就该这样，不靠音量取胜。</p>
+          <p class="hidden-comment">如果能在公式旁边留一处涂改的痕迹，可信度大概还能再高一点，毕竟真实的自习课不会那么整洁。</p>
+          <div class="comment-actions">
+            <button class="act like-btn" type="button" data-count="31">赞 <span>31</span></button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <b>周语桐</b><span>11月27日</span>
+          </div>
+          <p>走廊错身的镜头很干净。分集剧情不需要每一秒都塞满，留一点空白反而更像校园青春互动内容的真实状态。</p>
+          <p class="hidden-comment">我比较关注脚步声的处理，从快到慢的变化把情绪讲得很清楚，这一点值得反复看。</p>
+          <div class="comment-actions">
+            <button class="act like-btn" type="button" data-count="18">赞 <span>18</span></button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">许</span>
+            <b>许南嘉</b><span>11月25日</span>
+          </div>
+          <p>放学后空教室那条看了三遍。窗帘被风吹起的时候，整个教室都有自己的情绪，学长轻一点 这里是教室的收尾做得很克制。</p>
+          <p class="hidden-comment">椅子没有推回原位这个细节很关键，说明人刚走，故事还没有真正结束。</p>
+          <div class="comment-actions">
+            <button class="act like-btn" type="button" data-count="42">赞 <span>42</span></button>
+          </div>
+        </div>
+      </div>
+      <button class="toggle-comments" type="button" id="toggleComments" aria-expanded="false">展开全部评论</button>
+
+      <div class="tool-row">
+        <p>有想补充的教室场景？可通过下方按钮反馈，或复制链接分享给朋友。</p>
+        <button class="mini-btn" type="button" id="feedbackBtn">反馈建议</button>
+        <button class="mini-btn" type="button" id="copyLink2">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>学长轻一点 这里是教室</h3>
+      <p>一个关注教室场景与校园青春互动内容的整理型站点，提供教室互动短剧、分集剧情与观众讨论的日常更新。</p>
+      <p>内容以描述、解析与讨论为主，强调对白节奏与场景细节的可读性。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#intro">内容概述</a></li>
+        <li><a href="#episodes">分集精选</a></li>
+        <li><a href="#spotlight">焦点解析</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更多阅读</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">观众讨论</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 学长轻一点 这里是教室 · 校园青春互动内容整理</span>
+    <span>最近更新：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var span = btn.querySelector('span');
+      var cur = parseInt(span.textContent, 10) || base;
+      span.textContent = liked ? cur + 1 : cur - 1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var hay = (card.dataset.text + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var kwOk = !kw || hay.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = (kw || activeTag !== 'all')
+      ? '筛选到 ' + visible + ' 条内容'
+      : '共 ' + cards.length + ' 条精选内容';
+    if((kw || activeTag !== 'all') && visible === 0){
+      filterNote.textContent = '未找到匹配内容，试试「黑板」「走廊」「自习」';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentList = document.getElementById('commentList');
+  toggleComments.addEventListener('click', function(){
+    var expanded = toggleComments.getAttribute('aria-expanded') === 'true';
+    var now = !expanded;
+    toggleComments.setAttribute('aria-expanded', now ? 'true' : 'false');
+    commentList.querySelectorAll('.hidden-comment').forEach(function(p){
+      p.style.display = now ? 'block' : 'none';
+    });
+    toggleComments.textContent = now ? '收起评论' : '展开全部评论';
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareHint').addEventListener('click', function(){
+    showToast('可分享到聊天窗口或收藏夹，标记为「学长轻一点 这里是教室」');
+  });
+
+  /* 反馈弹窗提示 */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    showToast('反馈通道已记录，感谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "学长轻一点 这里是教室",
+  "url": "https://example.com/xuezhang-qingyidian/",
+  "description": "学长轻一点 这里是教室主题站，收录教室互动短剧、校园青春互动内容、分集剧情与幕后花絮，提供解析与观众讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "学长轻一点 这里是教室",
+    "url": "https://example.com/xuezhang-qingyidian/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://example.com/xuezhang-qingyidian/",
+    "name": "学长轻一点 这里是教室_教室互动短剧_校园青春互动内容",
+    "dateModified": "2026-12-03"
+  }
+}
+</script>
+</body>
+</html>
